@@ -4,7 +4,7 @@
 
 Computer Science student passionate about software engineering and building practical, reliable, and maintainable applications.
 
-I develop full-stack web applications with a focus on backend development, REST APIs, relational databases, and software quality.
+Interested in frontend development, UI/UX design, software testing and creating intuitive, accessible user experiences. Also familiar with backend development, REST APIs and relational databases.
 
 I enjoy transforming requirements into functional solutions, collaborating in Agile teams, and continuously improving my technical skills.
 
