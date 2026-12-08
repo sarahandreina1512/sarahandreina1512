@@ -25,7 +25,7 @@ A full-stack appointment management system for organizing clients, staff, treatm
 - Automated business rules for recurring treatment sessions.
 - Backend and end-to-end automated testing.
 
-**Tech Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Playwright
+**Tech Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · Alembic · Docker
 
 [View Repository](https://github.com/sarahandreina1512/Laser-system)
 
@@ -64,9 +64,9 @@ A responsive web application for vehicle rental and fleet management.
 |---|---|
 | Languages | Python, TypeScript, JavaScript, Java, SQL |
 | Frontend | React, Vite, Tailwind CSS, HTML5, CSS3 |
-| Backend | FastAPI, Spring Boot, REST APIs, SQLAlchemy |
+| Backend | FastAPI, Spring Boot, REST APIs |
 | Databases | PostgreSQL, Relational Database Design |
-| Testing | Pytest, Playwright, Postman |
+| Testing | Postman |
 | DevOps & Tools | Git, GitHub Actions, Docker, Docker Compose, Jira |
 | Methodologies | Agile, Scrum, Debugging |
 
