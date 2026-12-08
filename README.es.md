@@ -28,7 +28,7 @@ Aplicación Full-Stack para gestionar clientes, personal, salas de tratamiento, 
 - Control de asistencia y reglas de negocio para sesiones recurrentes.
 - Pruebas automatizadas de backend y frontend.
 
-**Tecnologías:** Python · FastAPI · React · TypeScript · PostgreSQL · SQLAlchemy · Alembic · Docker · Pytest · Playwright
+**Tecnologías:** Python · FastAPI · React · TypeScript · PostgreSQL · Docker 
 
 [Ver repositorio](https://github.com/sarahandreina1512/Laser-system)
 
@@ -67,9 +67,9 @@ Aplicación web responsive para alquiler de vehículos y gestión de flotas.
 |---|---|
 | Lenguajes | Python, TypeScript, JavaScript, Java, SQL |
 | Frontend | React, Vite, Tailwind CSS, HTML5, CSS3 |
-| Backend | FastAPI, Spring Boot, APIs REST, SQLAlchemy |
+| Backend | FastAPI, Spring Boot, APIs REST |
 | Bases de datos | PostgreSQL, diseño relacional |
-| Testing | Pytest, Playwright, Postman |
+| Testing | Postman |
 | DevOps y herramientas | Git, GitHub Actions, Docker, Docker Compose, Jira |
 | Metodologías | Agile, Scrum, Debugging |
 
